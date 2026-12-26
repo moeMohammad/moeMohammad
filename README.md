@@ -41,11 +41,11 @@ A fast PDF reader with tabs and annotations, built as a native app for Linux, ma
 <!-- Skills -->
 ## 🧰 Skills
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,dart,html,css,react,flutter,spring,flask,sklearn,tensorflow,postgres,cloudflare&perline=8" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=py,go,ts,js,java,dart,html,css,react,flutter,flask,sklearn,tensorflow,pytorch,postgres,cloudflare&perline=8" alt="skills" />
 </div>
 
-- Languages: Python, TypeScript, JavaScript, Java, Dart, HTML, CSS  
-- Frameworks/Libraries: React, Flutter, Spring Boot, Flask, scikit-learn, TensorFlow  
+- Languages: Python, Go, TypeScript, JavaScript, Java, Dart, HTML, CSS  
+- Frameworks/Libraries: React, Flutter, Flask, scikit-learn, TensorFlow, PyTorch  
 - Tools/Platforms: PostgreSQL, Cloudflare
 
 ---
