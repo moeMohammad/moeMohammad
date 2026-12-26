@@ -25,17 +25,13 @@ A movie and TV tracking platform.
   </a>
 </div>
 
-### UAEU Chat
-A platform for students at UAEU to help each other and share ideas.
+### Waddle
+A fast PDF reader with tabs and annotations, built as a native app for Linux, macOS, and Windows.
 
-- Live: [uaeu.chat](https://uaeu.chat/)
-- Repository: [AzizKri/uaeu-hub](https://github.com/AzizKri/uaeu-hub)
+- Repository: [moeMohammad/waddle](https://github.com/moeMohammad/waddle)
 
 <div>
-  <a href="https://uaeu.chat/">
-    <img alt="Live Site" src="https://img.shields.io/badge/Live-uaeu.chat-22c55e?style=for-the-badge&logo=google-chrome&logoColor=white">
-  </a>
-  <a href="https://github.com/AzizKri/uaeu-hub">
+  <a href="https://github.com/moeMohammad/waddle">
     <img alt="Repo" src="https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&logo=github&logoColor=white">
   </a>
 </div>
