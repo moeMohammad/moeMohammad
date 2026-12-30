@@ -17,9 +17,13 @@
 ### QuackTrack
 A movie and TV tracking platform.
 
+- Repository: [moeMohammad/quack_track](https://github.com/moeMohammad/quack_track)
 - Live: [quacktrack.tv](https://quacktrack.tv/)
 
 <div>
+  <a href="https://github.com/moeMohammad/quack_track">
+    <img alt="Repo" src="https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&logo=github&logoColor=white">
+  </a>
   <a href="https://quacktrack.tv/">
     <img alt="Live Site" src="https://img.shields.io/badge/Live-quacktrack.tv-22c55e?style=for-the-badge&logo=google-chrome&logoColor=white">
   </a>
